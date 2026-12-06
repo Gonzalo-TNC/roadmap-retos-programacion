@@ -12,5 +12,11 @@ Otra forma de
 poner comentarios
 '''
 
+my_variable = "Mi variable"
+my_variable = "Nuevo valor de mi variable"
+
+MI_CONSTANTE = "Mi constante" #por convención
+
+
 
 
